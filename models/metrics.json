@@ -1,0 +1,32 @@
+{
+  "model": "xgboost",
+  "boosting_rounds": 45,
+  "roc_auc": 0.8137,
+  "pr_auc": 0.5872,
+  "at_threshold_0.5": {
+    "threshold": 0.5,
+    "accuracy": 0.7007,
+    "precision": 0.4558,
+    "recall": 0.8122,
+    "f1": 0.5839,
+    "confusion_matrix": {
+      "tn": 687,
+      "fp": 351,
+      "fn": 68,
+      "tp": 294
+    }
+  },
+  "at_tuned_threshold": {
+    "threshold": 0.552,
+    "accuracy": 0.7364,
+    "precision": 0.4933,
+    "recall": 0.7155,
+    "f1": 0.584,
+    "confusion_matrix": {
+      "tn": 772,
+      "fp": 266,
+      "fn": 103,
+      "tp": 259
+    }
+  }
+}

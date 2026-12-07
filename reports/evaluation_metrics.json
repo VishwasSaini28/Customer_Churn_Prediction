@@ -1,0 +1,22 @@
+{
+  "model": "xgboost",
+  "test_rows": 1400,
+  "churn_rate": 0.2586,
+  "threshold": 0.552,
+  "roc_auc": 0.8137,
+  "pr_auc": 0.5872,
+  "brier_score": 0.179,
+  "mcc": 0.4153,
+  "accuracy": 0.7364,
+  "precision_churn": 0.4933,
+  "recall_churn": 0.7155,
+  "f1_churn": 0.584,
+  "confusion_matrix": {
+    "tn": 772,
+    "fp": 266,
+    "fn": 103,
+    "tp": 259
+  },
+  "top_decile_lift": 2.51,
+  "top_30pct_customers_capture_pct_of_churners": 63.0
+}
