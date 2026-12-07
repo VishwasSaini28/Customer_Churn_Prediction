@@ -66,6 +66,8 @@ plt.rcParams.update(
 st.markdown(
     """
     <style>
+    [data-testid="stSidebar"] { background: #FDE3E3; }
+    h1, h2, h3 { color: #8F3B3B; }
     .card { background: #FFFFFF; border: 1px solid #F5CACA; border-radius: 14px;
             padding: 14px 16px; box-shadow: 0 1px 4px rgba(224,122,122,.18); margin-bottom: 8px; }
     .card .label { font-size: .75rem; color: #9A5F5F; text-transform: uppercase; letter-spacing: .05em; }
@@ -106,8 +108,6 @@ HIGH_CUT = st.sidebar.slider(
 )
 st.sidebar.caption(f"Flag threshold (from training): {THRESHOLD:.2f}")
 st.sidebar.caption("Scores rank customers. They are not literal churn percentages.")
-if st.get_option("theme.base") != "light":
-    st.sidebar.warning("Pastel theme not loaded. Put .streamlit/config.toml next to app.py and restart the app.")
 
 
 # ------------------------------------------------------------------ helpers
